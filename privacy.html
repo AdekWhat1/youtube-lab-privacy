@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube Lab — Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #222;
+         max-width: 720px; margin: 0 auto; padding: 32px 20px; }
+  h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.2em; margin-top: 1.8em; }
+  .muted { color: #666; }
+  a { color: #6a3fd1; }
+  code { background: #f3f3f3; padding: 1px 4px; border-radius: 3px; }
+  footer { margin-top: 48px; font-size: 0.9em; color: #666; border-top: 1px solid #ddd; padding-top: 12px; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="muted">YouTube Lab · Last updated: December 3, 2026</p>
+
+<p>YouTube Lab ("the app") is a personal desktop application for Windows. The channel owner runs it on their own
+computer to produce and publish videos for their own YouTube channel. This page explains what data the app
+accesses, how it is used and stored, and how to remove it.</p>
+
+<h2>YouTube API Services</h2>
+<p>The app uses the YouTube API Services. By using the app's YouTube features you agree to be bound by the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in
+the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What data the app accesses</h2>
+<p>Only data of the channel that the owner connects, and only after the owner signs in with Google and grants
+permission:</p>
+<ul>
+  <li><strong>Analytics and channel / video details</strong>: scopes <code>yt-analytics.readonly</code> and
+    <code>youtube.readonly</code>. Used to show the audience retention of the owner's videos, match the drops to
+    the scenes of each video, and confirm that the signed-in account is the expected channel.</li>
+  <li><strong>Video uploads</strong>: scope <code>youtube.upload</code> (with <code>youtube.readonly</code> to confirm
+    the channel). Used only to upload the owner's own finished videos, their titles, descriptions, tags and
+    thumbnails, after the owner reviews and confirms every upload in the app.</li>
+  <li><strong>Public comments</strong> under the owner's videos (read only), so the owner can find factual questions
+    and topic requests. The app never posts, edits or deletes comments.</li>
+</ul>
+<p>The app does not access other channels' private data, the owner's contacts, email or any other Google
+services.</p>
+
+<h2>How the data is used</h2>
+<p>The data is used only to provide the app's features to the owner: showing analytics, uploading videos and
+reviewing comments. When the owner explicitly asks for it (a button with a price confirmation), a short summary of
+a video's retention curve or the text of new comments is sent to the Google Gemini API, under the owner's own paid
+API key, to produce an explanation for the owner. Nothing else is sent to anyone.</p>
+<p>The data is not sold, not shared with third parties, not used for advertising, and not used to train or improve
+AI models.</p>
+
+<h2>Where the data is stored</h2>
+<p>Everything is stored only locally on the owner's computer. There is no server and no cloud database operated by
+the app. OAuth tokens are encrypted with Windows DPAPI and can be read only by the same Windows user on the same
+computer. Backups made by the app never contain the tokens or API keys.</p>
+
+<h2>Retention and deletion</h2>
+<ul>
+  <li><strong>Disconnect.</strong> "Disconnect" in the app's settings revokes the app's access at Google, removes the
+    token and deletes the stored YouTube API data of that channel (analytics, comments) from the computer
+    immediately.</li>
+  <li><strong>Regular check.</strong> At least once every 30 days the app checks that each permission is still
+    valid; data received with a permission is kept only while that permission is valid. Stored comments are
+    refreshed or deleted at least once every 30 days.</li>
+  <li><strong>Access revoked elsewhere.</strong> If access is revoked outside the app (for example, in the Google
+    Account), the app detects it at the next check and deletes the stored data within 7 days.</li>
+</ul>
+
+<h2>How to revoke access</h2>
+<p>Use "Disconnect" in the app, or remove "YouTube Lab" from the third-party apps of your Google Account at any
+time: <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</p>
+
+<h2>Google API Services User Data Policy</h2>
+<p>The app's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version is published on this page with a new "Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy, please
+<a href="https://github.com/AdekWhat1/youtube-lab-privacy/issues">open an issue in this repository</a>.</p>
+
+<footer><a href="index.html">YouTube Lab</a></footer>
+</body>
+</html>
