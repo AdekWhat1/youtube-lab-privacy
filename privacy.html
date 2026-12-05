@@ -17,7 +17,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p class="muted">YouTube Lab · Last updated: December 3, 2026</p>
+<p class="muted">YouTube Lab · Last updated: December 5, 2026</p>
 
 <p>YouTube Lab ("the app") is a personal desktop application for Windows. The channel owner runs it on their own
 computer to produce and publish videos for their own YouTube channel. This page explains what data the app
@@ -40,6 +40,9 @@ permission:</p>
     thumbnails, after the owner reviews and confirms every upload in the app.</li>
   <li><strong>Public comments</strong> under the owner's videos (read only), so the owner can find factual questions
     and topic requests. The app never posts, edits or deletes comments.</li>
+  <li><strong>Public search results</strong> (scope <code>youtube.readonly</code>, read only): titles, view counts
+    and channel sizes of public videos for a topic the user types, to judge interest and competition before
+    making a video.</li>
 </ul>
 <p>The app does not access other channels' private data, the owner's contacts, email or any other Google
 services.</p>
@@ -56,6 +59,13 @@ AI models.</p>
 <p>Everything is stored only locally on the owner's computer. There is no server and no cloud database operated by
 the app. OAuth tokens are encrypted with Windows DPAPI and can be read only by the same Windows user on the same
 computer. Backups made by the app never contain the tokens or API keys.</p>
+
+<h2>Participants (other people using the app)</h2>
+<p>A few people known personally to the developer may use their own copy of the app for their own channels
+("participants"). Everything above applies to each participant in the same way: a participant signs in with their own
+Google account, their data and tokens stay only on their own computer, and nothing of it is sent to the developer
+or to other participants. The developer sees only the aggregate number of API requests in the Google Cloud console of
+the app, never any channel's data.</p>
 
 <h2>Retention and deletion</h2>
 <ul>
